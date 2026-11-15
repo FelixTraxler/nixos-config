@@ -74,6 +74,8 @@
         typst.enable = true;
         zig.enable = true;
         rust.enable = true;
+
+        julia.enable = true;
       };
 
       ui.nvim-ufo.enable = true;

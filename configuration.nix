@@ -54,6 +54,17 @@
   hardware.bluetooth.enable = true;
   services.blueman.enable = true;
 
+  # Give the active desktop user access to the TOTEM's Vial interface.
+  services.udev.packages = [
+    (pkgs.writeTextFile {
+      name = "totem-vial-udev";
+      destination = "/lib/udev/rules.d/70-totem-vial.rules";
+      text = ''
+        SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3a3c", ATTRS{idProduct}=="0002", IMPORT{builtin}="usb_id", ENV{ID_USB_INTERFACE_NUM}=="01", TAG+="uaccess"
+      '';
+    })
+  ];
+
   nix.settings.experimental-features = ["nix-command" "flakes"];
 
   # Fix blurring in electron apps on Wayland

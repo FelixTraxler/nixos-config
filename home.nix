@@ -252,6 +252,12 @@ in {
     type = "Application";
   };
 
+  xdg.desktopEntries.quest = {
+    name = "Quest";
+    exec = "${pkgs.appimage-run}/bin/appimage-run ${config.home.homeDirectory}/.local/opt/quest/Quest.AppImage";
+    categories = ["Office"];
+  };
+
   xdg.mimeApps = {
     enable = true;
     defaultApplications = {
@@ -383,6 +389,7 @@ in {
   home.packages = [
     snip
     zoomWayland
+    pkgs.appimage-run
     pkgs.htop
     pkgs.fortune
     pkgs.tree

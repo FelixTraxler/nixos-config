@@ -213,6 +213,7 @@
     codex
     code-cursor
     claude-code
+    antigravity-cli
     t3code
 
     aws-cdk-cli

@@ -228,6 +228,7 @@
 
     geteduroam
     openconnect
+    wireguard-tools
 
     uv
     vscode

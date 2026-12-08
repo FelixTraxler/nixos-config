@@ -231,6 +231,7 @@
 
     uv
     vscode
+    bruno
 
     gnupg
   ];

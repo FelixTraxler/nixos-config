@@ -118,6 +118,13 @@
     # Enable CUPS to print documents.
     printing.enable = true;
 
+    # Discover printers advertised on the local network.
+    avahi = {
+      enable = true;
+      nssmdns4 = true;
+      openFirewall = true;
+    };
+
     # Enable sound with pipewire.
     pulseaudio.enable = false;
     pipewire = {

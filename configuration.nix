@@ -242,6 +242,8 @@
     bruno
 
     gnupg
+
+    ollama
   ];
 
   fonts.packages = with pkgs; [

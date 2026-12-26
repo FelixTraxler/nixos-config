@@ -64,6 +64,7 @@
         nix.enable = true;
         markdown.enable = true;
         typescript.enable = true;
+        tsx.enable = true;
         html.enable = true;
         bash.enable = true;
         clang.enable = true;

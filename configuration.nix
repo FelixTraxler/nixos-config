@@ -240,6 +240,7 @@
     uv
     vscode
     bruno
+    intellij-idea
 
     gnupg
 

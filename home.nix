@@ -244,6 +244,13 @@ in {
     };
   };
 
+  xdg.configFile."lazygit/config.yml".text = ''
+    git:
+      diffRenderers:
+        - name: delta
+          command: ${pkgs.delta}/bin/delta --{{colorScheme}} --paging=never
+  '';
+
   xdg.desktopEntries.firefox-video = {
     name = "Firefox";
     exec = "firefox %f";
